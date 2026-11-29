@@ -1,0 +1,40 @@
+# Old addresses that still get visits (Search Console's "Not found (404)" list),
+# each sent on to where that page lives now. _plugins/redirects.rb builds a page
+# at every old path using the redirect layout: it is kept out of the sitemap and
+# out of search, and points Google at the new address as the canonical one.
+#
+# Key: the old path. Value: the new path on this site (or a full URL).
+# www. and http:// versions need no entries; GitHub Pages forwards those to
+# https://randomstringofwords.com with the same path.
+
+# Wix-era post addresses: Wix spelled apostrophes as "-" (doesn-t, i-m)
+/post/drafting-people-doesn-t-make-them-fighters/: /post/drafting-people-doesnt-make-them-fighters/
+/post/i-m-an-istp-and-frankly-that-s-everyone-else-s-problem/: /post/im-an-istp-and-frankly-thats-everyone-elses-problem/
+/post/your-car-doesn-t-run-on-dinosaurs/: /post/your-car-doesnt-run-on-dinosaurs/
+/post/the-food-is-a-lie-i-m-fat-fed-up-and-fighting-back/: /post/the-food-is-a-lie-im-fat-fed-up-and-fighting-back/
+/post/ugly-truth-about-racism/: /post/the-ugly-truth-about-racism/
+
+# Older post addresses with no /post/ in front
+/i-want-to-fly/: /post/i-want-to-fly/
+/dads-new-store/: /post/dads-new-store/
+/subluxation-a-chiropractic-crock-of-shit/: /post/subluxation-a-chiropractic-crock-of-shit/
+/i-hate-apple-fanboys/: /post/i-hate-apple-fanboys/
+
+# Wix-era pages
+/blog/: /archive/
+/about-me/: /about/
+/tip-jar/: https://jasonellisbuilds.com/support/?from=rsow
+/rv-10-build-log/: /rv-10/
+/category/all-products/: /tinkered-tactile/for-sale/
+
+# Tags renamed or folded into others by the tags overhaul (PR #67)
+/tag/3d-graphics/: /tag/3d-modeling/
+/tag/ruby-on-rails/: /tag/ruby/
+/tag/ux/: /tag/web-development/
+/tag/movie/: /tag/movies-tv/
+/tag/piracy/: /tag/copyright/
+/tag/riaa/: /tag/copyright/
+/tag/voting/: /tag/elections/
+/tag/wood-working/: /tag/woodworking/
+/tag/media/: /category/media/
+/tag/software/: /category/software/
