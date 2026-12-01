@@ -1,7 +1,7 @@
 ---
 title: "I Don't Like Roleplaying"
 layout: post
-date: 2027-01-03
+date: 2027-01-05
 image: /assets/images/2027/i-dont-like-roleplaying.jpg
 image_alt: "I Don't Like Roleplaying: a bald, gray-bearded man in battered leather armor rests his head on his fist and smiles at a medieval encampment, beside a parchment sign reading \"I'd Rather Build the Castle Than Pretend to Be the King,\" while friends laugh around a campfire behind him."
 categories:
