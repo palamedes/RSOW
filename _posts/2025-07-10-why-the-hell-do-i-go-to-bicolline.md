@@ -6,6 +6,7 @@ date: 2025-07-10
 categories:
 - Hobbies
 tags:
+- LARP
 - RPGs
 - Travel
 description: "Once a year I vanish into a medieval village in Quebec, become Angus Lachlen of the Horse and Hound, and haul a Nerf cannon into battle. Here's why."
