@@ -1,7 +1,7 @@
 ---
 title: "Congratulations, You're Educated. Now What?"
 layout: post
-date: 2027-01-09
+date: 2027-01-07
 image: /assets/images/2027/congratulations-youre-educated-now-what.jpg
 image_alt: "Congratulations, You're Educated. Now What?: under the headline \"Sold a Lie: Degrees vs. Trades,\" a frustrated young woman holds framed bachelor's and master's degrees beside a laptop of rejected job applications and a $127,540 student loan bill, while a welder, a lineman and a tradesman stand proudly in front of a pickup truck at sunset."
 categories:

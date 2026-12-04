@@ -1,7 +1,7 @@
 ---
 title: "What If Heaven and Hell Are the Same Place?"
 layout: post
-date: 2027-01-07
+date: 2027-01-05
 image: /assets/images/2027/what-if-heaven-and-hell-are-the-same-place.jpg
 image_alt: "What If Heaven and Hell Are the Same Place?: a man in a plaid shirt and ball cap sits on a rock, seen from behind, beneath a signpost pointing to \"Heaven?\" and \"Hell?\", with a golden castle and waterfall on one side and lava-filled cliffs on the other."
 categories:
