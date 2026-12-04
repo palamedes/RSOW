@@ -1,0 +1,25 @@
+{%- comment -%}
+A Facebook video or reel, played in Facebook's own embedded player, with a
+caption that links to it on Facebook (for readers whose browser or blocker
+keeps the player from loading). The player loads lazily, so it costs nothing
+until the reader scrolls near it. It uses the figure markup every design
+already styles (.post-figure, .post-figure-cap).
+
+Usage:
+  {% include facebook-video.html url="https://www.facebook.com/reel/1404629182744773" title="Reel: …" caption="The reel that started it." %}
+
+Params:
+  url      — the reel's or video's Facebook address (required)
+  title    — what the player shows, for screen readers (required)
+  caption  — a line shown above the Facebook link (optional)
+  link     — the link's text (default: "Watch the original video on Facebook")
+  width    — player width in px (default 320)
+  height   — player height in px (default 569, a vertical 9:16 reel at 320);
+             on a narrower screen the player shrinks and keeps this shape
+{%- endcomment -%}
+{%- assign fbv_w = include.width | default: 320 -%}
+{%- assign fbv_h = include.height | default: 569 -%}
+<figure class="post-figure post-figure--video" style="max-width:{{ fbv_w }}px">
+  <iframe src="https://www.facebook.com/plugins/video.php?href={{ include.url | url_encode }}&amp;show_text=false&amp;width={{ fbv_w }}&amp;t=0" width="{{ fbv_w }}" height="{{ fbv_h }}" title="{{ include.title | escape }}" loading="lazy" scrolling="no" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen style="display:block;width:100%;height:auto;aspect-ratio:{{ fbv_w }} / {{ fbv_h }};border:0;overflow:hidden;margin:0 auto"></iframe>
+  <figcaption class="post-figure-cap">{% if include.caption %}{{ include.caption }} {% endif %}<a href="{{ include.url }}" rel="noopener">{{ include.link | default: "Watch the original video on Facebook" }}</a></figcaption>
+</figure>
