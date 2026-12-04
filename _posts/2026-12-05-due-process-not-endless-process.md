@@ -1,7 +1,7 @@
 ---
 title: "Due Process, Not Endless Process"
 layout: post
-date: 2026-12-04 09:00:00 -0500
+date: 2026-12-05
 image: /assets/images/2027/due-process-not-endless-process.jpg
 image_alt: "Due Process, Not Endless Process: Nidal Hasan in Army camouflage with a HASAN name tape, in front of the Fort Hood gate with police lights and soldiers, a columned courthouse, a cobweb-covered hourglass beside case files stamped DELAY, and a judge's gavel."
 categories:
@@ -124,7 +124,7 @@ He was convicted and sentenced to death in 2013 under the Uniform Code of Milita
 
 Seventeen years after the murders, the ACLU stepped in to help challenge his conviction and sentence, trying to push his execution back to June of 2027. On November 30, a federal judge stayed his execution, giving him until June just to FILE the petition.
 
-Two days later, a federal appeals court said no. The Tenth Circuit threw out the stay, ruling that the judge had "committed legal error and thus abused its discretion," and the Army rescheduled the execution. Hasan is now set to face a firing squad at Fort Hood tomorrow, Saturday, December 5, at 2 p.m. Eastern. His lawyers have one last emergency request in front of the Supreme Court, but as of this writing, the execution is on.
+Two days later, a federal appeals court said no. The Tenth Circuit threw out the stay, ruling that the judge had "committed legal error and thus abused its discretion," and the Army rescheduled the execution. Hasan is now set to face a firing squad at Fort Hood today, Saturday, December 5, at 2 p.m. Eastern. His lawyers have one last emergency request in front of the Supreme Court, but as of this writing, the execution is on.
 
 Among his intended arguments is that he was improperly denied the ability to argue that he was defending the Taliban. An argument that has already been considered and rejected. He's also alleging that Trump and Hegseth acted out of religious and racial prejudice when approving and arranging his execution.
 
