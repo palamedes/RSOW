@@ -148,6 +148,7 @@
   a[href$="/investments/"]::before { background-image: icon("chart"); }
   a[href*="etsy.com"]::before      { background-image: icon("globe"); }
   a[href$="/laser/"]::before       { background-image: icon("paint"); }
+  a[href$="/tinkered-tactile/"]::before { background-image: icon("tools"); }
 
   // The Start menu lists the Tools links directly (views/_navmenu.scss).
   @include navmenu.flat;
