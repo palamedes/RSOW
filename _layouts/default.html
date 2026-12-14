@@ -144,6 +144,11 @@
                 <a href="{{ '/laser/' | relative_url }}" data-section="/laser/"{% if nav_sec == "/laser/" %} aria-current="{% if nav_path == '/laser/' %}page{% else %}true{% endif %}"{% endif %}>Laser Library</a>
               </div>
             </div>
+            {%- comment -%} The maker shop: its own site (layout tt.html, no RSOW
+            header), so it never needs aria-current. Default sets it apart in the
+            middle of the bar with the TT monogram (_layout.scss); other designs
+            show it as one more link. {%- endcomment %}
+            <a class="nav-tt" href="{{ site.data.tt.base | append: '/' | relative_url }}">Tinkered Tactile</a>
             <!-- <a href="{{ '/rv-10/' | relative_url }}">RV-10</a> -->
             <!-- <a href="{{ '/bicolline/' | relative_url }}">Bicolline</a> -->
           </nav>

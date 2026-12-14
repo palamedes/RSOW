@@ -64,6 +64,44 @@ $card-listen-me-h: #d18d17;
     @media (min-width: 861px) { .nav-menu-list a { font-size: 0.85rem; } }
   }
 
+  // Tinkered Tactile (default.html, .nav-tt), the maker shop: on its own in
+  // the middle of the bar, between the Tools menu and the social icons,
+  // behind the TT monogram. The phone menu lists it like the other links.
+  @media (min-width: 861px) {
+    .nav-links {
+      flex: 1;
+      align-items: center;
+    }
+
+    .nav-links .nav-tt {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45em;
+      margin: 0 auto;
+      padding: 0.1rem 0.8rem 0.1rem 0.15rem;
+      border: 1px solid #e3e6ea;
+      border-radius: 999px;
+      font-weight: 600;
+      color: #4a4a4a;
+      white-space: nowrap;
+
+      &::before {
+        content: "";
+        flex: none;
+        width: 19px;
+        height: 19px;
+        border-radius: 999px;
+        background: url("/assets/tinkered-tactile/brand/favicon.svg") center / cover;
+      }
+
+      &:hover {
+        color: #2673da;
+        border-color: #2673da;
+        text-decoration: none;
+      }
+    }
+  }
+
   .social-icons {
     display: flex;
     gap: 0.5rem;
