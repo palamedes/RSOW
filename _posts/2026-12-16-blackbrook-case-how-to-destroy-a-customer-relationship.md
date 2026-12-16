@@ -170,6 +170,8 @@ What the actual fuck?
 
 Did you guys forget that email is a written medium? I don't have to rely on my recollection of a telephone conversation. **I can literally scroll up approximately six inches and read your acknowledgment that my case was part of a production batch with a known issue.**
 
+That same email also offered me the replacement "at no additional cost under our warranty." Under your warranty. At no additional cost. That isn't a gesture of goodwill. That's you doing what your own warranty says you'll do.
+
 But apparently, providing me with a functioning version of the product I already paid for is now an act of corporate magnanimity.
 
 Imagine buying a toaster that doesn't toast bread. You contact the manufacturer, they acknowledge that the first batch of toasters doesn't actually toast anything, and then they explain that, out of the goodness of their hearts, they'll provide you with a toaster that does toast bread, provided you're willing to give them some more money.
