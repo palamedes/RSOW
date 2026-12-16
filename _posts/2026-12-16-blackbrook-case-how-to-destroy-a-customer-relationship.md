@@ -293,3 +293,166 @@ They had one last opportunity to end this transaction on a professional note. Ap
 Ladies and gentlemen, I present to you a customer service department that appears to be more concerned with winning an argument than retaining a customer, even if it means contradicting its own fucking excuses along the way.
 
 And that, more than anything else, is precisely why I'm writing this article.
+
+## The Full Email Exchange
+
+In the interest of full transparency, here's the entire email exchange with BlackBrook Case, word for word, typos and all. The only things I've left out are contact details (phone numbers, email addresses and signature links) and the copies of earlier emails that each reply quotes underneath.
+
+<details class="email-thread" markdown="1">
+<summary>Show the full email exchange (11 messages)</summary>
+
+**Me, through BlackBrook's contact form ("Returns & Exchanges")**<br>
+Tuesday, December 15, 2026, 7:50 PM ET
+
+> I purchased a magsafe case for the iphone duo from you guys but it wont magcharge through the case? was that a known issue? I feel like that defeats the purpose of mag charging. I'd like to setup a return.
+
+**BlackBrook Case Support (David)**<br>
+Wednesday, December 16, 2026, 7:44 AM ET
+
+> Hello,
+>
+> Thank you for reaching out. Unfortunately, the first production batch of our iPhone Duo cases, which includes your September purchase, had an issue with MagSafe charging compatibility.
+>
+> We have since resolved this issue in our second production batch.
+>
+> Although your order is outside our return window and is no longer eligible for a return or refund, we can send you a replacement case from our updated production batch at no additional cost under our warranty.
+>
+> We apologize for the inconvenience. Please confirm your current shipping address so we can arrange your replacement.
+>
+> Best regards,<br>
+> David
+>
+> Warm regards,<br>
+> BlackBrook Case Support Team
+
+**Me**<br>
+Wednesday, December 16, 2026, 8:31 AM ET
+
+> OKay David, go ahead and send the replacement case.
+>
+> Though I gotta say, it's a little bit shady to not allow the replacement considering you guys were selling the case long before the phone even came out. But whatever, if that's the kind of company you are.
+
+**BlackBrook Case Support**<br>
+Wednesday, December 16, 2026, 8:40 AM ET
+
+> Hi,
+>
+> We have sent you the replacement order details. The replacement case is provided at no charge, but you are responsible for the shipping fee, as per our standard replacement procedure.
+>
+> Please understand that we have not confirmed any manufacturing defect with your original case. We are offering this replacement as a gesture of goodwill.
+>
+> We also do not appreciate the accusations regarding our business practices or the tone of your previous message. We have made a reasonable effort to assist you and expect respectful communication in return.
+>
+> Once the shipping fee is paid, we will proceed with your replacement.
+
+**Me**<br>
+Wednesday, December 16, 2026, 8:52 AM ET
+
+> Let me get this straight.
+>
+> You sold me a product advertised as MagSafe compatible before the phone it was designed for was even commercially available. When I finally received the phone and discovered that your product did not function as advertised, your own representative explicitly stated:
+>
+> > "Unfortunately, the first production batch of our iPhone Duo cases, which includes your September purchase, had an issue with MagSafe charging compatibility. We have since resolved this issue in our second production batch."
+>
+> Yet somehow, in the span of two emails, you've gone from acknowledging a known production issue to claiming that no manufacturing defect has been confirmed and that you're doing me some sort of favor through a "gesture of goodwill."
+>
+> Do you not read your own correspondence?
+>
+> I purchased your product in good faith. I was unable to verify its functionality within your return window because the phone itself wasn't even available when I purchased the case. That is a consequence of your decision to sell a product ahead of the device's release, not a failure on my part.
+>
+> Now you expect me to spend additional money to receive a product that actually performs as originally advertised.
+>
+> And on top of that, you have the audacity to lecture me about my tone and take offense at my characterization of your business practices?
+>
+> Respect is a two-way street. Perhaps you should spend less time policing the tone of dissatisfied customers and more time examining why they are dissatisfied in the first place.
+>
+> Your latest response has done nothing but reinforce my original assessment of your company's business practices.
+>
+> I will not be paying you another penny to correct your own production issue. At this point, I would prefer a full refund rather than continue doing business with a company that apparently considers standing behind its products an act of generosity.
+>
+> I will also be forwarding this entire correspondence to your company's ownership and sharing my experience, including your contradictory statements, in public consumer reviews.
+>
+> I don't need to embellish anything. Your own words speak for themselves.
+>
+> Jason Ellis
+
+**BlackBrook Case Support (David)**<br>
+Wednesday, December 16, 2026, 9:08 AM ET
+
+> Hi,
+>
+> We reviewed our correspondence and realized that our previous email was intended for another customer with the same first name. We sincerely apologize for this mix-up.
+>
+> The statements regarding shipping fees, replacement order details and your previous communication were not applicable to your situation.
+>
+> As originally explained, your case was from our first production batch, which had a MagSafe charging compatibility issue. We corrected this issue in our second production batch.
+>
+> We will send you an updated replacement case at no cost, including shipping. We simply need you to confirm your current shipping address.
+>
+> We understand your frustration, particularly given the contradictory information in our previous email. That was our mistake, and we apologize for the unnecessary confusion.
+>
+> David
+
+**Me**<br>
+Wednesday, December 16, 2026, 9:14 AM ET
+
+> David,
+>
+> That's a rather remarkable coincidence, considering the email specifically addressed my comments regarding your business practices and the tone of my previous correspondence.
+>
+> Nevertheless, at this point, I am no longer interested in receiving a replacement. This entire experience has left me with absolutely no desire to own or use a BlackBrook product.
+>
+> You have now twice acknowledged that the product I purchased had a known production issue and did not function as advertised. Your return window is irrelevant to the fact that the product was sold before I could reasonably verify its functionality.
+>
+> I appreciate the apology, but I am requesting a full refund to my original payment method.
+>
+> Jason Ellis
+
+**BlackBrook Case Support**<br>
+Wednesday, December 16, 2026, 9:30 AM ET
+
+> i Jason,
+>
+> We have acknowledged the original production issue, apologized for our communication error and offered a replacement at no cost to you.
+>
+> Although we believe a complimentary replacement is a reasonable resolution, we respect your decision not to accept it. We will make an exception and approve your request for a full refund to your original payment method.
+>
+> That said, we do not appreciate the repeated accusations regarding our business practices. We accept responsibility for our mistakes, but we also expect respectful communication while working to resolve customer concerns.
+>
+> We regret that this experience has ended on such terms.
+
+**Me**<br>
+Wednesday, December 16, 2026, 9:34 AM ET
+
+> I appreciate the approval of my refund, but I genuinely have to ask: what repeated accusations?
+>
+> I questioned your business practices after being denied a refund for a product I couldn't reasonably test within your return window. I subsequently pointed out contradictions in your own written correspondence and questioned your explanation for those contradictions.
+>
+> Criticism of your business practices based on my firsthand experience is not an unsubstantiated accusation.
+>
+> What I find particularly remarkable is that even now, when you have an opportunity to conclude this transaction professionally, you apparently cannot resist reprimanding me yet again.
+>
+> You seem considerably more concerned with how I reacted to your mistakes than with the fact that your mistakes caused that reaction in the first place.
+>
+> Respect is earned, not demanded.
+>
+> Thank you for approving the refund. I look forward to receiving it.
+>
+> Jason Ellis
+
+**Me**<br>
+Wednesday, December 16, 2026, 9:35 AM ET
+
+> Unless, of course, this email was also intended for the other Jason. In which case, please pass along my condolences. He seems to be having a remarkably similar experience with your company.
+
+**BlackBrook Case Support**<br>
+Wednesday, December 16, 2026, 9:37 AM ET
+
+> Hi Jason,
+>
+> Your full refund has been processed to your original payment method. Please allow a few business days for your bank to reflect the refund.
+>
+> Warm regards,<br>
+> BlackBrook Case Support Team
+
+</details>
