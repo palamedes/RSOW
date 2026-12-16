@@ -118,6 +118,16 @@ ai_notes:
         url: "https://blackbrookcase.com/policies/refund-policy"
 ---
 
+> **Update: BlackBrook Case has agreed to issue a full refund.**
+>
+> Credit where credit is due. They ultimately agreed to the resolution I originally requested, and I appreciate that.
+>
+> However, the refund doesn't invalidate anything I've written here. This article isn't about the money anymore. It's about the spectacularly unnecessary series of events that turned a simple product defect into an adversarial relationship between a company and its customer.
+>
+> Getting my money back resolves the transaction. It doesn't repair the relationship.
+>
+> And that, BlackBrook, is the entire fucking point.
+
 There is a fundamental difference between selling a shitty product and being a shitty company. A good company can occasionally produce a bad product. Manufacturing defects happen, quality control misses things, and sometimes shit just goes wrong. Most reasonable people understand that.
 
 What separates a good company from a shitty company is what happens **after** something goes wrong.
