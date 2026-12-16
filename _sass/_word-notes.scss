@@ -14,7 +14,7 @@ $wn-edge: #ead27a;
 .word-note {
   text-decoration-line: underline;
   text-decoration-style: wavy;
-  text-decoration-color: $wn-gold;
+  text-decoration-color: rgba($wn-gold, .5); // the gold at half strength, so the squiggle doesn't shout
   text-decoration-thickness: 1.5px;
   text-underline-offset: .3em;
   text-decoration-skip-ink: none;
