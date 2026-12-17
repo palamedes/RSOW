@@ -43,12 +43,30 @@
   }
 }
 
-// ── Chat transcript: a terminal session kept as it was typed ──
-// Wraps instead of scrolling sideways, and stays a box of its own when
-// opened so the rest of the post doesn't drop a few screens down.
+// ── Chat transcript: a terminal session with a reasoning model ──
+// Three voices: my prompts (.chat-you, bold), the model's thinking
+// (.chat-think, a <pre>, so each design's code styling applies, then
+// smaller and a little faded) and its actual replies (.chat-reply, the
+// design's ordinary text). The whole thing is a scrolling box of its own
+// when opened, so the rest of the post doesn't drop a few screens down.
 .post .chat-transcript {
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
   max-height: 75vh;
   overflow-y: auto;
+  margin: 1rem 0 0;
+  padding: 0 0.9rem 0 1rem;
+  border-left: 3px solid color-mix(in srgb, currentColor 22%, transparent);
+
+  .chat-you {
+    font-weight: 700;
+    margin: 1.4em 0 0.6em;
+  }
+  .chat-think {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 0.8em;
+    line-height: 1.55;
+    opacity: 0.85;
+    margin: 0.6em 0 1em;
+  }
+  .chat-reply p { margin: 0 0 0.8em; }
 }
