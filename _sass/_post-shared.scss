@@ -1,0 +1,54 @@
+// ════════════════════════════════════════════════════════════════
+//  Post-body pieces every design loads as they are. Each one leans on
+//  classes the designs already style (.post-photo, pre), so it only adds
+//  layout and stays out of the look.
+// ════════════════════════════════════════════════════════════════
+
+// ── Photo trio: one big photo on the left, two stacked on the right ──
+// The photos also carry .post-photo, so each design's own border, shadow
+// and corner radius still apply; this only places them. The right-hand
+// pair sit at 4:3 and the big one fills both rows (cropped by object-fit,
+// which costs it a few pixels at most when it is about 4:3 itself).
+// Narrow screens: the big one full width, the other two side by side.
+.post .post-trio {
+  clear: both;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 12px;
+  margin: 1.8rem 0;
+  padding: 0;
+
+  .post-photo {
+    width: 100%;
+    margin: 0;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  .post-photo:first-child {
+    grid-row: span 2;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+
+  @media (max-width: 560px) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px;
+
+    .post-photo:first-child {
+      grid-column: 1 / -1;
+      grid-row: auto;
+      height: auto;
+      aspect-ratio: 4 / 3;
+    }
+  }
+}
+
+// ── Chat transcript: a terminal session kept as it was typed ──
+// Wraps instead of scrolling sideways, and stays a box of its own when
+// opened so the rest of the post doesn't drop a few screens down.
+.post .chat-transcript {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 75vh;
+  overflow-y: auto;
+}

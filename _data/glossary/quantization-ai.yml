@@ -1,0 +1,11 @@
+word: quantization
+say: kwon-tuh-ZAY-shun
+pos: noun
+topic: technology
+definition: >-
+  Shrinking an AI model by storing its billions of internal numbers with less
+  precision, such as 4 bits each instead of 16. The model then fits on an
+  ordinary graphics card and runs faster, usually at some cost in accuracy.
+origin: >-
+  From quantum, Latin for "how much."
+forms: [quantization]
