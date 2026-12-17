@@ -35,6 +35,7 @@
 @use "views/zine/tags";
 @use "build";
 @use "views/zine/post";
+@use "post-shared";
 @use "views/zine/player";
 @use "views/zine/ai-notes";
 @use "views/zine/word-notes";

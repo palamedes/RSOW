@@ -63,6 +63,7 @@
 @use "views/broadsheet/tags";
 @use "build";
 @use "views/broadsheet/post";
+@use "post-shared";
 @use "views/broadsheet/player";
 @use "views/broadsheet/ai-notes";
 @use "views/broadsheet/word-notes";
