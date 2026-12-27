@@ -144,7 +144,7 @@ And that would be a perfectly reasonable argument if the sticker were the entire
 
 Here's the part that I suspect most Americans haven't given a second thought.
 
-That little halal certification sticker on the side of your groceries isn't necessarily free. Somebody is getting paid to put it there.
+That little halal certification sticker on the side of your groceries isn't necessarily free. **Somebody is getting paid to put it there.**
 
 And what, exactly, are those organizations doing with the money?
 
@@ -166,7 +166,7 @@ That's directly from their own website. And as far as I'm concerned, that's the 
 
 If I showed up on your doorstep with a Bible and told you that my mission was to spread the good news of Jesus Christ, would you honestly think I was running a fucking literacy program?
 
-The financial records don't tell us whether that particular grant came from certification fees or other revenue. They do tell us that the organization collecting those fees is also financing Islamic religious outreach.
+The financial records don't tell us whether that particular grant came from certification fees or other revenue. **They do tell us that the organization collecting those fees is also financing Islamic religious outreach.**
 
 Now imagine, for just a moment, that American food manufacturers started paying a Christian organization to certify everything from breakfast cereal to bottled water, and that organization was subsequently donating hundreds of thousands of dollars to evangelical missionaries whose stated objective was to bring Christianity to every household in America.
 
@@ -196,7 +196,7 @@ My question is considerably simpler.
 
 These companies are making a calculated business decision. They're banking on gaining customers who require halal certification without losing customers who couldn't previously have given two shits about it.
 
-They're banking on Americans not caring.
+**They're banking on Americans not caring.**
 
 Well, some of us are starting to care.
 
