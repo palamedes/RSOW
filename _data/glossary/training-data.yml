@@ -1,0 +1,9 @@
+word: training data
+say: TRAY-ning DAY-tuh
+pos: noun phrase
+topic: technology
+definition: >-
+  The text, images, code or other examples an AI system learns from. The
+  system adjusts itself to match patterns in those examples, then uses the
+  patterns to produce something new.
+forms: [training data]
